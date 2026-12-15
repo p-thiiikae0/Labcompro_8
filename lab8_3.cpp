@@ -2,7 +2,9 @@
 using namespace std;
 
 char before(char x){
-	//Write your function definition here
+	if (x < 'A' or  x >'Z') return '0';
+	if ( x == 'A') return 'Z';
+	return char( x-1 );
 }
 
 int main(){
